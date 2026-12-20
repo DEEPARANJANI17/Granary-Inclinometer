@@ -23,3 +23,8 @@
 4. **Level 4: Grain Terrace** — 5 chutes and 3 auger hoppers.
 5. **Level 5: Steep Chutes** — 5 chutes and 3 fast auger hoppers.
 6. **Level 6: Master Inclinometer** — Final challenge with 6 chutes and 4 fast augers.
+
+## Features
+- 6 progressive granary levels
+- Bumper wall collision and cycling auger hoppers
+- High score saved locally via `localStorage`
