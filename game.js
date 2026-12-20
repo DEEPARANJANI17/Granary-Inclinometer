@@ -405,13 +405,7 @@ function draw() {
   drawBackground();
 
   // Bumper walls
-  for (const b of bumpers) {
-    ctx.fillStyle = "#78350f";
-    ctx.fillRect(b.x, b.y, b.w, b.h);
-    ctx.strokeStyle = "#d97706";
-    ctx.lineWidth = 2;
-    ctx.strokeRect(b.x, b.y, b.w, b.h);
-  }
+  drawBumpers();
 
   // Silo chutes
   for (const c of chutes) {
