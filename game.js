@@ -435,15 +435,7 @@ function draw() {
   drawChutes();
 
   // Auger hoppers
-  for (const a of augers) {
-    ctx.beginPath();
-    ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
-    ctx.fillStyle = "#ef4444";
-    ctx.fill();
-    ctx.lineWidth = 3;
-    ctx.strokeStyle = "#fecaca";
-    ctx.stroke();
-  }
+  drawAugers();
 
   // Player plumb-bob
   if (invulnTimer <= 0 || Math.floor(invulnTimer * 10) % 2 === 0) {
