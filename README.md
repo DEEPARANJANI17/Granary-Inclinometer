@@ -5,6 +5,11 @@
 **Implementation:** Single-screen 2D HTML5 Canvas & JavaScript  
 **Core Mechanic:** Balance plumb-bobs across silo-chute inclinometer arrays and grade steep switchbacks without tipping loads.
 
+## How to Play
+1. Open `index.html` in any modern web browser.
+2. Move your plumb-bob to each grey silo chute to grade it (turns green).
+3. Navigate around angled bumper walls and avoid red cycling auger hoppers!
+
 ## Controls
 - **WASD / Arrow Keys**: Move
 - **P**: Pause / Resume
