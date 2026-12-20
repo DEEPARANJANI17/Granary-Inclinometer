@@ -392,11 +392,7 @@ function drawBackground() {
 }
 
 function draw() {
-  ctx.fillStyle = "#140f0a";
-  ctx.fillRect(0, 0, W, H);
-  ctx.strokeStyle = "#4a3a26";
-  ctx.lineWidth = 10;
-  ctx.strokeRect(5, 5, W - 10, H - 10);
+  drawBackground();
 
   // Bumper walls
   for (const b of bumpers) {
