@@ -413,6 +413,18 @@ function drawChutes() {
   }
 }
 
+function drawAugers() {
+  for (const a of augers) {
+    ctx.beginPath();
+    ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
+    ctx.fillStyle = "#ef4444";
+    ctx.fill();
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = "#fecaca";
+    ctx.stroke();
+  }
+}
+
 function draw() {
   drawBackground();
 
