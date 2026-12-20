@@ -420,15 +420,7 @@ function draw() {
   drawBumpers();
 
   // Silo chutes
-  for (const c of chutes) {
-    ctx.beginPath();
-    ctx.arc(c.x, c.y, c.r, 0, Math.PI * 2);
-    ctx.fillStyle = c.graded ? "#22c55e" : "#475569";
-    ctx.fill();
-    ctx.lineWidth = 3;
-    ctx.strokeStyle = c.graded ? "#bbf7d0" : "#94a3b8";
-    ctx.stroke();
-  }
+  drawChutes();
 
   // Auger hoppers
   for (const a of augers) {
