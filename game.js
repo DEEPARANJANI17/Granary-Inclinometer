@@ -391,6 +391,16 @@ function drawBackground() {
   ctx.strokeRect(5, 5, W - 10, H - 10);
 }
 
+function drawBumpers() {
+  for (const b of bumpers) {
+    ctx.fillStyle = "#78350f";
+    ctx.fillRect(b.x, b.y, b.w, b.h);
+    ctx.strokeStyle = "#d97706";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(b.x, b.y, b.w, b.h);
+  }
+}
+
 function draw() {
   drawBackground();
 
