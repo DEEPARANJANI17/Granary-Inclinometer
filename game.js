@@ -471,6 +471,14 @@ function loop(now) {
   update(dt);
   draw();
   requestAnimationFrame(loop);
+
+if (bestScore > 0) {
+  overlaySubtitle.textContent = `Balance plumb-bobs and grade steep switchbacks without tipping! (Best: ${bestScore})`;
+}
 }
 
 requestAnimationFrame(loop);
+
+if (bestScore > 0) {
+  overlaySubtitle.textContent = `Balance plumb-bobs and grade steep switchbacks without tipping! (Best: ${bestScore})`;
+}
