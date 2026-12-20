@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1501: Granary Inclinometer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+    <header class="hud-bar">
+      <div class="hud-title">
+        <span class="badge">G1501</span>
+        <h1>Granary Inclinometer</h1>
+        <span class="badge-diff">Hard</span>
+      </div>
+      <div class="hud-stats">
+        <div class="stat" title="Current Level"><span class="label">Level:</span> <span id="hud-level">1 / 6</span></div>
+        <div class="stat" title="Graded Chutes"><span class="label">Chutes:</span> <span id="hud-chutes">0 / 0</span></div>
+        <div class="stat" title="Remaining Time"><span class="label">Time:</span> <span id="hud-time">--</span></div>
+        <div class="stat" title="Remaining Lives"><span class="label">Lives:</span> <span id="hud-lives">3</span></div>
+        <div class="stat" title="Current Score"><span class="label">Score:</span> <span id="hud-score">0</span></div>
+      </div>
+      <button id="btn-restart" class="btn-restart" title="Restart Level (R)">Restart</button>
+    </header>
+
+    <div class="canvas-container">
+      <canvas id="gameCanvas" width="800" height="520" aria-label="Granary Inclinometer 2D Game Canvas"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <h2 id="overlay-title">Granary Inclinometer</h2>
+          <p id="overlay-subtitle">Balance plumb-bobs and grade steep switchbacks without tipping!</p>
+          <p id="overlay-instructions" class="instructions">
+            Move with <strong>WASD / Arrow Keys</strong>.<br />
+            Reach each <strong>silo chute</strong> to grade it while keeping your balance.<br />
+            Bounce off <strong>angled bumper walls</strong> and avoid <strong>clogged auger hoppers</strong>!
+          </p>
+          <button id="btn-action" class="btn-primary" title="Start or Continue">Start Game</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="controls-hint">
+      <span>Move: <strong>WASD / Arrows</strong></span>
+      <span>•</span>
+      <span>Pause: <strong>P</strong></span>
+      <span>•</span>
+      <span>Restart: <strong>R</strong></span>
+      <span>•</span>
+      <span>Goal: Grade all silo chutes before time runs out!</span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
