@@ -410,6 +410,13 @@ function drawChutes() {
     ctx.lineWidth = 3;
     ctx.strokeStyle = c.graded ? "#bbf7d0" : "#94a3b8";
     ctx.stroke();
+
+    if (c.graded) {
+      ctx.beginPath();
+      ctx.arc(c.x, c.y, c.r * 0.4, 0, Math.PI * 2);
+      ctx.fillStyle = "#dcfce7";
+      ctx.fill();
+    }
   }
 }
 
