@@ -429,6 +429,11 @@ function drawAugers() {
     ctx.lineWidth = 3;
     ctx.strokeStyle = "#fecaca";
     ctx.stroke();
+
+    ctx.beginPath();
+    ctx.arc(a.x, a.y, a.r * 0.35, 0, Math.PI * 2);
+    ctx.fillStyle = "#7f1d1d";
+    ctx.fill();
   }
 }
 
