@@ -28,3 +28,6 @@
 - 6 progressive granary levels
 - Bumper wall collision and cycling auger hoppers
 - High score saved locally via `localStorage`
+
+## Status
+Active development — 6 playable levels ready.
