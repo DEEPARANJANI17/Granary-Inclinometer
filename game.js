@@ -446,6 +446,11 @@ function drawPlayer() {
     ctx.lineWidth = 3;
     ctx.strokeStyle = "#fef9c3";
     ctx.stroke();
+
+    ctx.beginPath();
+    ctx.arc(player.x, player.y, 4, 0, Math.PI * 2);
+    ctx.fillStyle = "#92400e";
+    ctx.fill();
   }
 }
 
