@@ -33,4 +33,4 @@
 Complete (v1.0.0) — 6 playable levels ready in any modern browser.
 
 ## License
-MIT — Created for the 2D Game World Record collection.
+MIT — Created for the 2D Game World Record collection (v1.0.0).
