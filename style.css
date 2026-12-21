@@ -106,6 +106,7 @@ body {
 
 .btn-restart:hover {
   background: #614c32;
+  transform: translateY(-1px);
 }
 
 .canvas-container {
